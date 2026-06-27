@@ -42,21 +42,7 @@
 - `src/pages/AnalysePage.jsx` — tips carousel, saves resumeText
 - `src/pages/ResultPage.jsx` — minor cleanup
 
-### Added
-- `src/hooks/useTheme.jsx` — dark/light context
-- `src/components/Confetti.jsx` — feature 10
-- `src/components/RadarChart.jsx` — feature 8
-- `src/components/SparkLine.jsx` — feature 2
-- `src/components/CoverLetterModal.jsx` — feature 5
-- `src/components/CompareModal.jsx` — feature 6
-- `src/components/TipsCarousel.jsx` — feature 7
 
-### Kept as-is (bring from your project)
-- `src/hooks/useAuth.jsx`
-- `src/lib/supabase.js`
-- `src/lib/analyser.js`
-- `src/lib/pdfParser.js`
-- `vite.config.js`, `package.json`, `public/`
 
 ## 🚀 Setup
 
